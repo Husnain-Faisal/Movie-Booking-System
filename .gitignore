@@ -1,0 +1,17 @@
+# Compiled C++ binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+
+# Build output
+build/
+Debug/
+Release/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Uncomment if you do not want to share VS Code workspace settings
+# .vscode/
