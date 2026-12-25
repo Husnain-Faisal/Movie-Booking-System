@@ -59,4 +59,4 @@ If your source file has a different name, replace `main.cpp` in the compile comm
 
 ## Author
 
-Muhammad Husnain
+Muhammad Husnain Faisal
